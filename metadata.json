@@ -1,0 +1,6 @@
+{
+  "name": "Aura AI",
+  "description": "A high-performance, minimalist AI assistant powered by Gemini 3 Flash. Features a sleek interface, real-time streaming, and professional typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chat", "Markdown Support", "Real-time Streaming"]
+}
